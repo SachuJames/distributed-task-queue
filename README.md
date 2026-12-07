@@ -5,6 +5,7 @@
 **A distributed task queue on Redis Streams, with the operational parts actually built.**
 
 [![CI](https://github.com/SachuJames/distributed-task-queue/actions/workflows/ci.yml/badge.svg)](https://github.com/SachuJames/distributed-task-queue/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/SachuJames/distributed-task-queue)](https://github.com/SachuJames/distributed-task-queue/releases)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688.svg)
